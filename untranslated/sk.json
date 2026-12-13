@@ -1,6 +1,12 @@
 [
     {
         "source": "src/locales/sk.json",
+        "key": "format.misc.moreItems",
+        "defaultValue": "{count} more",
+        "value": "{count} more"
+    },
+    {
+        "source": "src/locales/sk.json",
         "key": "format.misc.nextPostingTime",
         "defaultValue": "Next posting: {time}",
         "value": "Next posting: {time}"
@@ -142,6 +148,30 @@
         "key": "E-mail",
         "defaultValue": "E-mail",
         "value": "E-mail"
+    },
+    {
+        "source": "src/locales/sk.json",
+        "key": "Add Transaction from Template",
+        "defaultValue": "Add Transaction from Template",
+        "value": "Add Transaction from Template"
+    },
+    {
+        "source": "src/locales/sk.json",
+        "key": "Show Dropdown Menu",
+        "defaultValue": "Show Dropdown Menu",
+        "value": "Show Dropdown Menu"
+    },
+    {
+        "source": "src/locales/sk.json",
+        "key": "Scheduled Transaction Calendar",
+        "defaultValue": "Scheduled Transaction Calendar",
+        "value": "Scheduled Transaction Calendar"
+    },
+    {
+        "source": "src/locales/sk.json",
+        "key": "Maximum Items per Day",
+        "defaultValue": "Maximum Items per Day",
+        "value": "Maximum Items per Day"
     },
     {
         "source": "src/locales/sk.json",

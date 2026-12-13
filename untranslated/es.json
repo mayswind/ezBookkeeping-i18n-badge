@@ -1,6 +1,12 @@
 [
     {
         "source": "src/locales/es.json",
+        "key": "format.misc.moreItems",
+        "defaultValue": "{count} more",
+        "value": "{count} more"
+    },
+    {
+        "source": "src/locales/es.json",
         "key": "format.misc.lineIndex",
         "defaultValue": "Line {index}",
         "value": "Line {index}"
@@ -52,12 +58,6 @@
         "key": "format.misc.everyMultiDaysOfYear",
         "defaultValue": "Every {days} of year",
         "value": "Every {days} of year"
-    },
-    {
-        "source": "src/locales/es.json",
-        "key": "format.misc.everyNDays",
-        "defaultValue": "Every {n} days",
-        "value": "Every {n} days"
     },
     {
         "source": "src/locales/es.json",
@@ -1150,6 +1150,30 @@
         "key": "Default Action",
         "defaultValue": "Default Action",
         "value": "Default Action"
+    },
+    {
+        "source": "src/locales/es.json",
+        "key": "Add Transaction from Template",
+        "defaultValue": "Add Transaction from Template",
+        "value": "Add Transaction from Template"
+    },
+    {
+        "source": "src/locales/es.json",
+        "key": "Show Dropdown Menu",
+        "defaultValue": "Show Dropdown Menu",
+        "value": "Show Dropdown Menu"
+    },
+    {
+        "source": "src/locales/es.json",
+        "key": "Scheduled Transaction Calendar",
+        "defaultValue": "Scheduled Transaction Calendar",
+        "value": "Scheduled Transaction Calendar"
+    },
+    {
+        "source": "src/locales/es.json",
+        "key": "Maximum Items per Day",
+        "defaultValue": "Maximum Items per Day",
+        "value": "Maximum Items per Day"
     },
     {
         "source": "src/locales/es.json",

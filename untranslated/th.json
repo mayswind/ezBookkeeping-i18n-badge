@@ -1,39 +1,9 @@
 [
     {
         "source": "src/locales/th.json",
-        "key": "format.misc.nHour",
-        "defaultValue": "{n} Hour",
-        "value": "{n} Hour"
-    },
-    {
-        "source": "src/locales/th.json",
-        "key": "format.misc.nHours",
-        "defaultValue": "{n} Hours",
-        "value": "{n} Hours"
-    },
-    {
-        "source": "src/locales/th.json",
-        "key": "format.misc.nDay",
-        "defaultValue": "{n} Day",
-        "value": "{n} Day"
-    },
-    {
-        "source": "src/locales/th.json",
-        "key": "format.misc.nDays",
-        "defaultValue": "{n} Days",
-        "value": "{n} Days"
-    },
-    {
-        "source": "src/locales/th.json",
-        "key": "format.misc.nMonth",
-        "defaultValue": "{n} Month",
-        "value": "{n} Month"
-    },
-    {
-        "source": "src/locales/th.json",
-        "key": "format.misc.nMonths",
-        "defaultValue": "{n} Months",
-        "value": "{n} Months"
+        "key": "format.misc.moreItems",
+        "defaultValue": "{count} more",
+        "value": "{count} more"
     },
     {
         "source": "src/locales/th.json",
@@ -100,12 +70,6 @@
         "key": "format.misc.everyMultiDaysOfYear",
         "defaultValue": "Every {days} of year",
         "value": "Every {days} of year"
-    },
-    {
-        "source": "src/locales/th.json",
-        "key": "format.misc.everyNDays",
-        "defaultValue": "Every {n} days",
-        "value": "Every {n} days"
     },
     {
         "source": "src/locales/th.json",
@@ -1870,6 +1834,30 @@
         "key": "Default Action",
         "defaultValue": "Default Action",
         "value": "Default Action"
+    },
+    {
+        "source": "src/locales/th.json",
+        "key": "Add Transaction from Template",
+        "defaultValue": "Add Transaction from Template",
+        "value": "Add Transaction from Template"
+    },
+    {
+        "source": "src/locales/th.json",
+        "key": "Show Dropdown Menu",
+        "defaultValue": "Show Dropdown Menu",
+        "value": "Show Dropdown Menu"
+    },
+    {
+        "source": "src/locales/th.json",
+        "key": "Scheduled Transaction Calendar",
+        "defaultValue": "Scheduled Transaction Calendar",
+        "value": "Scheduled Transaction Calendar"
+    },
+    {
+        "source": "src/locales/th.json",
+        "key": "Maximum Items per Day",
+        "defaultValue": "Maximum Items per Day",
+        "value": "Maximum Items per Day"
     },
     {
         "source": "src/locales/th.json",

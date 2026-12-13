@@ -1,6 +1,12 @@
 [
     {
         "source": "src/locales/id.json",
+        "key": "format.misc.moreItems",
+        "defaultValue": "{count} more",
+        "value": "{count} more"
+    },
+    {
+        "source": "src/locales/id.json",
         "key": "calendar.Gregorian",
         "defaultValue": "Gregorian",
         "value": "Gregorian"
@@ -46,6 +52,30 @@
         "key": "Tab",
         "defaultValue": "Tab",
         "value": "Tab"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Add Transaction from Template",
+        "defaultValue": "Add Transaction from Template",
+        "value": "Add Transaction from Template"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Show Dropdown Menu",
+        "defaultValue": "Show Dropdown Menu",
+        "value": "Show Dropdown Menu"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Scheduled Transaction Calendar",
+        "defaultValue": "Scheduled Transaction Calendar",
+        "value": "Scheduled Transaction Calendar"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Maximum Items per Day",
+        "defaultValue": "Maximum Items per Day",
+        "value": "Maximum Items per Day"
     },
     {
         "source": "src/locales/id.json",

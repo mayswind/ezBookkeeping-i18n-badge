@@ -1,6 +1,12 @@
 [
     {
         "source": "src/locales/tr.json",
+        "key": "format.misc.moreItems",
+        "defaultValue": "{count} more",
+        "value": "{count} more"
+    },
+    {
+        "source": "src/locales/tr.json",
         "key": "format.misc.nextPostingTime",
         "defaultValue": "Next posting: {time}",
         "value": "Next posting: {time}"
@@ -46,6 +52,30 @@
         "key": "Unable to load language resources. Please try again.",
         "defaultValue": "Unable to load language resources. Please try again.",
         "value": "Unable to load language resources. Please try again."
+    },
+    {
+        "source": "src/locales/tr.json",
+        "key": "Add Transaction from Template",
+        "defaultValue": "Add Transaction from Template",
+        "value": "Add Transaction from Template"
+    },
+    {
+        "source": "src/locales/tr.json",
+        "key": "Show Dropdown Menu",
+        "defaultValue": "Show Dropdown Menu",
+        "value": "Show Dropdown Menu"
+    },
+    {
+        "source": "src/locales/tr.json",
+        "key": "Scheduled Transaction Calendar",
+        "defaultValue": "Scheduled Transaction Calendar",
+        "value": "Scheduled Transaction Calendar"
+    },
+    {
+        "source": "src/locales/tr.json",
+        "key": "Maximum Items per Day",
+        "defaultValue": "Maximum Items per Day",
+        "value": "Maximum Items per Day"
     },
     {
         "source": "src/locales/tr.json",
