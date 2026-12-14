@@ -1,36 +1,36 @@
 [
     {
-        "source": "src/locales/pt_PT.json",
+        "source": "src/locales/pt.json",
         "key": "Original",
         "defaultValue": "Original",
         "value": "Original"
     },
     {
-        "source": "src/locales/pt_PT.json",
+        "source": "src/locales/pt.json",
         "key": "Token",
         "defaultValue": "Token",
         "value": "Token"
     },
     {
-        "source": "src/locales/pt_PT.json",
+        "source": "src/locales/pt.json",
         "key": "E-mail",
         "defaultValue": "E-mail",
         "value": "E-mail"
     },
     {
-        "source": "src/locales/pt_PT.json",
+        "source": "src/locales/pt.json",
         "key": "Editor",
         "defaultValue": "Editor",
         "value": "Editor"
     },
     {
-        "source": "src/locales/pt_PT.json",
+        "source": "src/locales/pt.json",
         "key": "Longitude",
         "defaultValue": "Longitude",
         "value": "Longitude"
     },
     {
-        "source": "src/locales/pt_PT.json",
+        "source": "src/locales/pt.json",
         "key": "Latitude",
         "defaultValue": "Latitude",
         "value": "Latitude"
