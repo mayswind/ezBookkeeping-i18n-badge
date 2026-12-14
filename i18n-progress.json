@@ -119,6 +119,14 @@
         "backendTotal": 10,
         "totalProgress": 99.49
     },
+    "pt-PT": {
+        "languageTag": "pt-PT",
+        "frontendTranslated": 2529,
+        "frontendTotal": 2535,
+        "backendTranslated": 10,
+        "backendTotal": 10,
+        "totalProgress": 99.76
+    },
     "ro": {
         "languageTag": "ro",
         "frontendTranslated": 2128,
