@@ -34,5 +34,11 @@
         "key": "Latitude",
         "defaultValue": "Latitude",
         "value": "Latitude"
+    },
+    {
+        "source": "src/locales/pt.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]

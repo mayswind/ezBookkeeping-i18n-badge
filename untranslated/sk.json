@@ -250,5 +250,11 @@
         "key": "HEX value",
         "defaultValue": "HEX value",
         "value": "HEX value"
+    },
+    {
+        "source": "src/locales/sk.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]

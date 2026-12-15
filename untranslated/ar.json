@@ -106,5 +106,11 @@
         "key": "Maximum Items per Day",
         "defaultValue": "Maximum Items per Day",
         "value": "Maximum Items per Day"
+    },
+    {
+        "source": "src/locales/ar.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]

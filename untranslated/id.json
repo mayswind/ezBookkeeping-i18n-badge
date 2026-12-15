@@ -94,5 +94,11 @@
         "key": "Transfer",
         "defaultValue": "Transfer",
         "value": "Transfer"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]

@@ -88,5 +88,11 @@
         "key": "Editor",
         "defaultValue": "Editor",
         "value": "Editor"
+    },
+    {
+        "source": "src/locales/it.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]

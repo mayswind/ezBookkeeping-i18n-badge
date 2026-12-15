@@ -2335,6 +2335,12 @@
     },
     {
         "source": "src/locales/es.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
+    },
+    {
+        "source": "src/locales/es.json",
         "key": "Invalid date range",
         "defaultValue": "Invalid date range",
         "value": "Invalid date range"

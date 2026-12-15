@@ -826,5 +826,11 @@
         "key": "Unable to clear cache",
         "defaultValue": "Unable to clear cache",
         "value": "Unable to clear cache"
+    },
+    {
+        "source": "src/locales/hi.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]

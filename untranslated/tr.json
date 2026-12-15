@@ -154,5 +154,11 @@
         "key": "HEX value",
         "defaultValue": "HEX value",
         "value": "HEX value"
+    },
+    {
+        "source": "src/locales/tr.json",
+        "key": "Invalid Number",
+        "defaultValue": "Invalid Number",
+        "value": "Invalid Number"
     }
 ]
