@@ -159,6 +159,14 @@
         "backendTotal": 10,
         "totalProgress": 76.99
     },
+    "sv": {
+        "languageTag": "sv",
+        "frontendTranslated": 2531,
+        "frontendTotal": 2537,
+        "backendTranslated": 10,
+        "backendTotal": 10,
+        "totalProgress": 99.76
+    },
     "ta": {
         "languageTag": "ta",
         "frontendTranslated": 1976,

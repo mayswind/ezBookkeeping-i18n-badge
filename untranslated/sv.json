@@ -1,0 +1,38 @@
+[
+    {
+        "source": "src/locales/sv.json",
+        "key": "Original",
+        "defaultValue": "Original",
+        "value": "Original"
+    },
+    {
+        "source": "src/locales/sv.json",
+        "key": "Status",
+        "defaultValue": "Status",
+        "value": "Status"
+    },
+    {
+        "source": "src/locales/sv.json",
+        "key": "Filter",
+        "defaultValue": "Filter",
+        "value": "Filter"
+    },
+    {
+        "source": "src/locales/sv.json",
+        "key": "Token",
+        "defaultValue": "Token",
+        "value": "Token"
+    },
+    {
+        "source": "src/locales/sv.json",
+        "key": "Version",
+        "defaultValue": "Version",
+        "value": "Version"
+    },
+    {
+        "source": "src/locales/sv.json",
+        "key": "Format",
+        "defaultValue": "Format",
+        "value": "Format"
+    }
+]
