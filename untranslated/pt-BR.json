@@ -31,6 +31,18 @@
     },
     {
         "source": "src/locales/pt_BR.json",
+        "key": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
+        "defaultValue": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
+        "value": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
+        "key": "If the account is eligible for password reset, a password reset email will be sent",
+        "defaultValue": "If the account is eligible for password reset, a password reset email will be sent",
+        "value": "If the account is eligible for password reset, a password reset email will be sent"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
         "key": "Add Transaction from Template",
         "defaultValue": "Add Transaction from Template",
         "value": "Add Transaction from Template"
