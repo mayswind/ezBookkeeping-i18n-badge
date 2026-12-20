@@ -157,6 +157,12 @@
     },
     {
         "source": "src/locales/ro.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/ro.json",
         "key": "color.amount.Blue",
         "defaultValue": "Blue",
         "value": "Blue"

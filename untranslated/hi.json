@@ -391,6 +391,12 @@
     },
     {
         "source": "src/locales/hi.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/hi.json",
         "key": "sample.insightsExplorerCustomChart.headerComment",
         "defaultValue": "Example script:",
         "value": "Example script:"

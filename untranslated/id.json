@@ -13,6 +13,12 @@
     },
     {
         "source": "src/locales/id.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/id.json",
         "key": "currency.name.ZWG",
         "defaultValue": "Zimbabwe Gold",
         "value": "Zimbabwe Gold"

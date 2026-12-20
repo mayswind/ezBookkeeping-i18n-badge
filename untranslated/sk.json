@@ -91,6 +91,12 @@
     },
     {
         "source": "src/locales/sk.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/sk.json",
         "key": "pageSpecific.scheduledTransactionListPage.disabled",
         "defaultValue": "Disabled",
         "value": "Disabled"

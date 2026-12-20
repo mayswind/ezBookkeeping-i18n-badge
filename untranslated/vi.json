@@ -397,6 +397,12 @@
     },
     {
         "source": "src/locales/vi.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/vi.json",
         "key": "numeral.Indian Number Grouping",
         "defaultValue": "Indian Number Grouping",
         "value": "Indian Number Grouping"

@@ -7,6 +7,12 @@
     },
     {
         "source": "src/locales/pt_BR.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
         "key": "Original",
         "defaultValue": "Original",
         "value": "Original"

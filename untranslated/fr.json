@@ -289,6 +289,12 @@
     },
     {
         "source": "src/locales/fr.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/fr.json",
         "key": "numeral.Apostrophe",
         "defaultValue": "Apostrophe",
         "value": "Apostrophe"

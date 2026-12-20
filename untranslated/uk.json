@@ -211,6 +211,12 @@
     },
     {
         "source": "src/locales/uk.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/uk.json",
         "key": "color.amount.Blue",
         "defaultValue": "Blue",
         "value": "Blue"

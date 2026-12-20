@@ -295,6 +295,12 @@
     },
     {
         "source": "src/locales/kn.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/kn.json",
         "key": "numeral.Dot",
         "defaultValue": "Dot",
         "value": "Dot"

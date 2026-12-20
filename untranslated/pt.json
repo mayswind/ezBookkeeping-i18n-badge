@@ -1,6 +1,12 @@
 [
     {
         "source": "src/locales/pt.json",
+        "key": "numeral.Arabic",
+        "defaultValue": "Arabic",
+        "value": "Arabic"
+    },
+    {
+        "source": "src/locales/pt.json",
         "key": "Original",
         "defaultValue": "Original",
         "value": "Original"
