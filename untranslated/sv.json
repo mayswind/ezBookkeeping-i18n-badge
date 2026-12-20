@@ -37,6 +37,12 @@
     },
     {
         "source": "src/locales/sv.json",
+        "key": "Map Heatmap Chart",
+        "defaultValue": "Map Heatmap Chart",
+        "value": "Map Heatmap Chart"
+    },
+    {
+        "source": "src/locales/sv.json",
         "key": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
         "defaultValue": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
         "value": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent"

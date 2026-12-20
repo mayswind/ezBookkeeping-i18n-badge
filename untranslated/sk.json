@@ -133,6 +133,12 @@
     },
     {
         "source": "src/locales/sk.json",
+        "key": "Map Heatmap Chart",
+        "defaultValue": "Map Heatmap Chart",
+        "value": "Map Heatmap Chart"
+    },
+    {
+        "source": "src/locales/sk.json",
         "key": "Loading...",
         "defaultValue": "Loading...",
         "value": "Loading..."

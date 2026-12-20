@@ -1189,6 +1189,12 @@
     },
     {
         "source": "src/locales/ko.json",
+        "key": "Map Heatmap Chart",
+        "defaultValue": "Map Heatmap Chart",
+        "value": "Map Heatmap Chart"
+    },
+    {
+        "source": "src/locales/ko.json",
         "key": "Custom Chart",
         "defaultValue": "Custom Chart",
         "value": "Custom Chart"

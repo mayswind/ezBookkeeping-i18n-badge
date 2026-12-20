@@ -13,6 +13,12 @@
     },
     {
         "source": "src/locales/pl.json",
+        "key": "Map Heatmap Chart",
+        "defaultValue": "Map Heatmap Chart",
+        "value": "Map Heatmap Chart"
+    },
+    {
+        "source": "src/locales/pl.json",
         "key": "E-mail",
         "defaultValue": "E-mail",
         "value": "E-mail"
