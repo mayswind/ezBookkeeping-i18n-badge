@@ -13,6 +13,12 @@
     },
     {
         "source": "src/locales/pt_BR.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
         "key": "Original",
         "defaultValue": "Original",
         "value": "Original"
@@ -85,6 +91,12 @@
     },
     {
         "source": "src/locales/pt_BR.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
         "key": "Longitude",
         "defaultValue": "Longitude",
         "value": "Longitude"
@@ -100,6 +112,18 @@
         "key": "Tags",
         "defaultValue": "Tags",
         "value": "Tags"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/pt_BR.json",

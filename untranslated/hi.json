@@ -397,6 +397,12 @@
     },
     {
         "source": "src/locales/hi.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/hi.json",
         "key": "sample.insightsExplorerCustomChart.headerComment",
         "defaultValue": "Example script:",
         "value": "Example script:"
@@ -751,9 +757,27 @@
     },
     {
         "source": "src/locales/hi.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/hi.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/hi.json",
         "key": "Unable to add transactions",
         "defaultValue": "Unable to add transactions",
         "value": "Unable to add transactions"
+    },
+    {
+        "source": "src/locales/hi.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/hi.json",

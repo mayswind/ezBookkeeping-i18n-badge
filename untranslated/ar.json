@@ -85,6 +85,12 @@
     },
     {
         "source": "src/locales/ar.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/ar.json",
         "key": "Map Heatmap Chart",
         "defaultValue": "Map Heatmap Chart",
         "value": "Map Heatmap Chart"
@@ -124,6 +130,24 @@
         "key": "Maximum Items per Day",
         "defaultValue": "Maximum Items per Day",
         "value": "Maximum Items per Day"
+    },
+    {
+        "source": "src/locales/ar.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/ar.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/ar.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/ar.json",

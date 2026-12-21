@@ -223,6 +223,12 @@
     },
     {
         "source": "src/locales/el.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/el.json",
         "key": "error.mcp tool is not enabled",
         "defaultValue": "MCP tool is not enabled",
         "value": "MCP tool is not enabled"
@@ -949,6 +955,12 @@
     },
     {
         "source": "src/locales/el.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/el.json",
         "key": "Add Multiple Transactions",
         "defaultValue": "Add Multiple Transactions",
         "value": "Add Multiple Transactions"
@@ -1123,9 +1135,21 @@
     },
     {
         "source": "src/locales/el.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/el.json",
         "key": "Unable to add transactions",
         "defaultValue": "Unable to add transactions",
         "value": "Unable to add transactions"
+    },
+    {
+        "source": "src/locales/el.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/el.json",

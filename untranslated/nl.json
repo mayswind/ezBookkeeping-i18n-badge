@@ -1465,6 +1465,12 @@
     },
     {
         "source": "src/locales/nl.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/nl.json",
         "key": "error.transaction category icon is invalid",
         "defaultValue": "Transaction category icon is invalid",
         "value": "Transaction category icon is invalid"
@@ -3967,6 +3973,12 @@
     },
     {
         "source": "src/locales/nl.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/nl.json",
         "key": "Paste Amount",
         "defaultValue": "Paste Amount",
         "value": "Paste Amount"
@@ -4609,9 +4621,21 @@
     },
     {
         "source": "src/locales/nl.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/nl.json",
         "key": "Unable to add transactions",
         "defaultValue": "Unable to add transactions",
         "value": "Unable to add transactions"
+    },
+    {
+        "source": "src/locales/nl.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/nl.json",

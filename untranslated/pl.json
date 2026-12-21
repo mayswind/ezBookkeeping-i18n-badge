@@ -7,6 +7,12 @@
     },
     {
         "source": "src/locales/pl.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/pl.json",
         "key": "Token",
         "defaultValue": "Token",
         "value": "Token"
@@ -40,6 +46,24 @@
         "key": "If the account is eligible for password reset, a password reset email will be sent",
         "defaultValue": "If the account is eligible for password reset, a password reset email will be sent",
         "value": "If the account is eligible for password reset, a password reset email will be sent"
+    },
+    {
+        "source": "src/locales/pl.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/pl.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/pl.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/pl.json",

@@ -25,6 +25,12 @@
     },
     {
         "source": "src/locales/it.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/it.json",
         "key": "parameter.password",
         "defaultValue": "Password",
         "value": "Password"
@@ -112,6 +118,24 @@
         "key": "Editor",
         "defaultValue": "Editor",
         "value": "Editor"
+    },
+    {
+        "source": "src/locales/it.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/it.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/it.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/it.json",

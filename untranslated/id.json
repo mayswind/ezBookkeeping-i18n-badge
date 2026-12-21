@@ -25,6 +25,12 @@
     },
     {
         "source": "src/locales/id.json",
+        "key": "error.transaction notes are too long",
+        "defaultValue": "Transaction notes are too long",
+        "value": "Transaction notes are too long"
+    },
+    {
+        "source": "src/locales/id.json",
         "key": "parameter.email",
         "defaultValue": "Email",
         "value": "Email"
@@ -118,6 +124,24 @@
         "key": "Transfer",
         "defaultValue": "Transfer",
         "value": "Transfer"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Notes",
+        "defaultValue": "Notes",
+        "value": "Notes"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Your transaction notes (optional)",
+        "defaultValue": "Your transaction notes (optional)",
+        "value": "Your transaction notes (optional)"
+    },
+    {
+        "source": "src/locales/id.json",
+        "key": "Add Notes",
+        "defaultValue": "Add Notes",
+        "value": "Add Notes"
     },
     {
         "source": "src/locales/id.json",
