@@ -3181,6 +3181,18 @@
     },
     {
         "source": "src/locales/vi.json",
+        "key": "System Preset",
+        "defaultValue": "System Preset",
+        "value": "System Preset"
+    },
+    {
+        "source": "src/locales/vi.json",
+        "key": "Last Used Account",
+        "defaultValue": "Last Used Account",
+        "value": "Last Used Account"
+    },
+    {
+        "source": "src/locales/vi.json",
         "key": "Fiscal Year Start Date",
         "defaultValue": "Fiscal Year Start Date",
         "value": "Fiscal Year Start Date"

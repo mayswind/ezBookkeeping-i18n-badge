@@ -1747,6 +1747,18 @@
     },
     {
         "source": "src/locales/fr.json",
+        "key": "System Preset",
+        "defaultValue": "System Preset",
+        "value": "System Preset"
+    },
+    {
+        "source": "src/locales/fr.json",
+        "key": "Last Used Account",
+        "defaultValue": "Last Used Account",
+        "value": "Last Used Account"
+    },
+    {
+        "source": "src/locales/fr.json",
         "key": "Use Last Reconciled Time",
         "defaultValue": "Use Last Reconciled Time",
         "value": "Use Last Reconciled Time"

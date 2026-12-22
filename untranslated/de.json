@@ -745,6 +745,18 @@
     },
     {
         "source": "src/locales/de.json",
+        "key": "System Preset",
+        "defaultValue": "System Preset",
+        "value": "System Preset"
+    },
+    {
+        "source": "src/locales/de.json",
+        "key": "Last Used Account",
+        "defaultValue": "Last Used Account",
+        "value": "Last Used Account"
+    },
+    {
+        "source": "src/locales/de.json",
         "key": "Passcode",
         "defaultValue": "Passcode",
         "value": "Passcode"

@@ -763,6 +763,18 @@
     },
     {
         "source": "src/locales/ja.json",
+        "key": "System Preset",
+        "defaultValue": "System Preset",
+        "value": "System Preset"
+    },
+    {
+        "source": "src/locales/ja.json",
+        "key": "Last Used Account",
+        "defaultValue": "Last Used Account",
+        "value": "Last Used Account"
+    },
+    {
+        "source": "src/locales/ja.json",
         "key": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
         "defaultValue": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
         "value": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent"

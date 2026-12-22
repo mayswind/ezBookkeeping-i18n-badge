@@ -2863,6 +2863,18 @@
     },
     {
         "source": "src/locales/nl.json",
+        "key": "System Preset",
+        "defaultValue": "System Preset",
+        "value": "System Preset"
+    },
+    {
+        "source": "src/locales/nl.json",
+        "key": "Last Used Account",
+        "defaultValue": "Last Used Account",
+        "value": "Last Used Account"
+    },
+    {
+        "source": "src/locales/nl.json",
         "key": "Calendar Display Type",
         "defaultValue": "Calendar Display Type",
         "value": "Calendar Display Type"
