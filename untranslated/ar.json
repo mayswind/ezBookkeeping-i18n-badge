@@ -85,66 +85,6 @@
     },
     {
         "source": "src/locales/ar.json",
-        "key": "error.transaction notes are too long",
-        "defaultValue": "Transaction notes are too long",
-        "value": "Transaction notes are too long"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "Map Heatmap Chart",
-        "defaultValue": "Map Heatmap Chart",
-        "value": "Map Heatmap Chart"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "System Preset",
-        "defaultValue": "System Preset",
-        "value": "System Preset"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "Last Used Account",
-        "defaultValue": "Last Used Account",
-        "value": "Last Used Account"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
-        "defaultValue": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent",
-        "value": "If the account exists, the password is correct and the email address is not yet verified, a validation email will be sent"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "If the account is eligible for password reset, a password reset email will be sent",
-        "defaultValue": "If the account is eligible for password reset, a password reset email will be sent",
-        "value": "If the account is eligible for password reset, a password reset email will be sent"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "Add Transaction from Template",
-        "defaultValue": "Add Transaction from Template",
-        "value": "Add Transaction from Template"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "Show Dropdown Menu",
-        "defaultValue": "Show Dropdown Menu",
-        "value": "Show Dropdown Menu"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "Scheduled Transaction Calendar",
-        "defaultValue": "Scheduled Transaction Calendar",
-        "value": "Scheduled Transaction Calendar"
-    },
-    {
-        "source": "src/locales/ar.json",
-        "key": "Maximum Items per Day",
-        "defaultValue": "Maximum Items per Day",
-        "value": "Maximum Items per Day"
-    },
-    {
-        "source": "src/locales/ar.json",
         "key": "Notes",
         "defaultValue": "Notes",
         "value": "Notes"
