@@ -79,6 +79,12 @@
     },
     {
         "source": "src/locales/sv.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/sv.json",
         "key": "Notes",
         "defaultValue": "Notes",
         "value": "Notes"

@@ -2,31 +2,31 @@
     "ar": {
         "languageTag": "ar",
         "frontendTranslated": 2529,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 99.3
+        "totalProgress": 99.26
     },
     "de": {
         "languageTag": "de",
         "frontendTranslated": 2285,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 89.75
+        "totalProgress": 89.72
     },
     "el": {
         "languageTag": "el",
         "frontendTranslated": 2253,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 88.5
+        "totalProgress": 88.47
     },
     "en": {
         "languageTag": "en",
-        "frontendTranslated": 2547,
-        "frontendTotal": 2547,
+        "frontendTranslated": 2548,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
         "totalProgress": 100
@@ -34,191 +34,191 @@
     "es": {
         "languageTag": "es",
         "frontendTranslated": 2319,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 91.08
+        "totalProgress": 91.05
     },
     "fr": {
         "languageTag": "fr",
         "frontendTranslated": 1753,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 68.95
+        "totalProgress": 68.92
     },
     "hi": {
         "languageTag": "hi",
         "frontendTranslated": 2398,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 94.17
+        "totalProgress": 94.14
     },
     "id": {
         "languageTag": "id",
         "frontendTranslated": 2520,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 98.94
+        "totalProgress": 98.91
     },
     "it": {
         "languageTag": "it",
         "frontendTranslated": 2521,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 98.98
+        "totalProgress": 98.94
     },
     "ja": {
         "languageTag": "ja",
         "frontendTranslated": 2219,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 87.17
+        "totalProgress": 87.14
     },
     "kn": {
         "languageTag": "kn",
         "frontendTranslated": 1859,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 6,
         "backendTotal": 10,
-        "totalProgress": 72.94
+        "totalProgress": 72.91
     },
     "ko": {
         "languageTag": "ko",
         "frontendTranslated": 1959,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 77
+        "totalProgress": 76.97
     },
     "nl": {
         "languageTag": "nl",
         "frontendTranslated": 1528,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 60.15
+        "totalProgress": 60.13
     },
     "pl": {
         "languageTag": "pl",
         "frontendTranslated": 2533,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 99.45
+        "totalProgress": 99.41
     },
     "pt": {
         "languageTag": "pt",
         "frontendTranslated": 2530,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 99.34
+        "totalProgress": 99.3
     },
     "pt-BR": {
         "languageTag": "pt-BR",
         "frontendTranslated": 2523,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 99.06
+        "totalProgress": 99.02
     },
     "ro": {
         "languageTag": "ro",
         "frontendTranslated": 2129,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 83.65
+        "totalProgress": 83.62
     },
     "ru": {
         "languageTag": "ru",
         "frontendTranslated": 1983,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 77.94
+        "totalProgress": 77.91
     },
     "sk": {
         "languageTag": "sk",
         "frontendTranslated": 2494,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 97.93
+        "totalProgress": 97.89
     },
     "sl": {
         "languageTag": "sl",
         "frontendTranslated": 1951,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 76.69
+        "totalProgress": 76.66
     },
     "sv": {
         "languageTag": "sv",
         "frontendTranslated": 2531,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 99.37
+        "totalProgress": 99.34
     },
     "ta": {
         "languageTag": "ta",
         "frontendTranslated": 1976,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 77.67
+        "totalProgress": 77.64
     },
     "th": {
         "languageTag": "th",
         "frontendTranslated": 1776,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 69.85
+        "totalProgress": 69.82
     },
     "tr": {
         "languageTag": "tr",
         "frontendTranslated": 2510,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 98.55
+        "totalProgress": 98.51
     },
     "uk": {
         "languageTag": "uk",
         "frontendTranslated": 2125,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 83.5
+        "totalProgress": 83.46
     },
     "vi": {
         "languageTag": "vi",
         "frontendTranslated": 1334,
-        "frontendTotal": 2547,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
-        "totalProgress": 52.56
+        "totalProgress": 52.54
     },
     "zh-Hans": {
         "languageTag": "zh-Hans",
-        "frontendTranslated": 2547,
-        "frontendTotal": 2547,
+        "frontendTranslated": 2548,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
         "totalProgress": 100
     },
     "zh-Hant": {
         "languageTag": "zh-Hant",
-        "frontendTranslated": 2547,
-        "frontendTotal": 2547,
+        "frontendTranslated": 2548,
+        "frontendTotal": 2548,
         "backendTranslated": 10,
         "backendTotal": 10,
         "totalProgress": 100

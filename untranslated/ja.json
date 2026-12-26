@@ -943,6 +943,12 @@
     },
     {
         "source": "src/locales/ja.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/ja.json",
         "key": "Average Amount per Active Day",
         "defaultValue": "Average Amount per Active Day",
         "value": "Average Amount per Active Day"

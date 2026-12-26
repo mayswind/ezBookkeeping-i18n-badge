@@ -121,6 +121,12 @@
     },
     {
         "source": "src/locales/id.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/id.json",
         "key": "Editor",
         "defaultValue": "Editor",
         "value": "Editor"

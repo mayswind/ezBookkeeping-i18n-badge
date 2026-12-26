@@ -1783,6 +1783,12 @@
     },
     {
         "source": "src/locales/kn.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/kn.json",
         "key": "Import Queries",
         "defaultValue": "Import Queries",
         "value": "Import Queries"

@@ -97,6 +97,12 @@
     },
     {
         "source": "src/locales/pt_BR.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/pt_BR.json",
         "key": "Editor",
         "defaultValue": "Editor",
         "value": "Editor"

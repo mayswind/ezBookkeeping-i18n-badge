@@ -763,6 +763,12 @@
     },
     {
         "source": "src/locales/hi.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/hi.json",
         "key": "Delete Transaction",
         "defaultValue": "Delete Transaction",
         "value": "Delete Transaction"

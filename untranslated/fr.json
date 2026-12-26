@@ -2065,6 +2065,12 @@
     },
     {
         "source": "src/locales/fr.json",
+        "key": "Save Date Range with Exploration",
+        "defaultValue": "Save Date Range with Exploration",
+        "value": "Save Date Range with Exploration"
+    },
+    {
+        "source": "src/locales/fr.json",
         "key": "Import Queries",
         "defaultValue": "Import Queries",
         "value": "Import Queries"
